@@ -1,20 +1,20 @@
 {
-  "name": "static_ffmpeg",
-  "package": "static_ffmpeg",
-  "version": "1.0.0",
-  "title": "مكتبة static_ffmpeg — مكتبة static_ffmpeg للغة APL للغة APL",
-  "description": "مكتبة static_ffmpeg للغة APL. كلمات عربية للغة APL تلف حزمة static_ffmpeg.",
-  "entry": "static_ffmpeg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "static_ffmpeg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "static_ffmpeg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-static_ffmpeg"
+ "name": "static_ffmpeg",
+ "package": "static_ffmpeg",
+ "version": "1.0.0",
+ "title": "مكتبة static_ffmpeg للغة APL",
+ "description": "مكتبة static_ffmpeg للغة APL. كلمات عربية للغة APL تلف حزمة static_ffmpeg.",
+ "entry": "static_ffmpeg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "static_ffmpeg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "static_ffmpeg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-static_ffmpeg"
 }
